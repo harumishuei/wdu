@@ -1,0 +1,8 @@
+created: '2024-11-17 16:45:02.989049'
+description: Tiny Page Layout Model
+module_class: watson_doc_understanding.blocks.layout_detection.layout_model.TinyLayoutModel
+module_id: 13af57b2-4f46-4dcd-bf2d-8cab3a1ab4e9
+name: Tiny Layout Model
+version: 1.0.0
+watson_doc_understanding_version: 0.9.0
+zipfile_provenance: /Users/iklamer/VSCodeProjects/WDU/release/models_upload/tiny_layout_model_v1-0-0_2024-11-17_16_45_02-989049.zip

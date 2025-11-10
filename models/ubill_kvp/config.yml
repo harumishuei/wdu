@@ -1,0 +1,8 @@
+UBILL_KVP_WEIGHTS_LOCATION: artifacts
+created: '2024-05-01 13:21:02.989049'
+module_class: watson_doc_understanding.blocks.ubill_kvp.kvp.KVP
+module_id: 097ce836-e740-42c3-92b5-cd0929142517
+name: UBILL KVP
+version: 0.1.1
+watson_core_version: 1.21.0
+zipfile_provenance: /dccstor/blind_kvp/inbar/wdu/upload_models/ubill_kvp_v0-1-1_2024-05-01_13_21_02-989049.zip

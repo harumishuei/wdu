@@ -1,0 +1,9 @@
+created: '2025-01-08 13:21:02.190244'
+description: ZRL Tiny TableFormer model
+module_class: watson_doc_understanding.blocks.table_extraction.table_former.TableFormer
+module_id: c2b025c4-b2f2-42d8-9a17-77dd6585755e
+name: Tiny Table Former (TF)
+saved: '2025-01-08 13:21:02.190244'
+version: 1.8.0
+watson_doc_understanding_version: 0.9.0
+zipfile_provenance: /Users/iklamer/VSCodeProjects/WDU/release/models_upload/tiny_table_former_v1-8-0_2025-01-08_13_21_02-190244.zip

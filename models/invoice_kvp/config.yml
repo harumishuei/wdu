@@ -1,0 +1,8 @@
+INVOICE_KVP_WEIGHTS_LOCATION: artifacts
+created: '2023-11-07 13:21:02.989049'
+module_class: watson_doc_understanding.blocks.kvp.invoice.kvp.KVPModel
+module_id: 097ce836-e740-42c3-92b5-cd0929142507
+name: INVOICE KVP
+version: 0.1.1
+watson_core_version: 1.21.0
+zipfile_provenance: /Users/iklamer/PycharmProjects/wdu_container/models2/invoice_kvp_v0-1-1_2023-11-07_13_21_02-989049.zip

@@ -1,0 +1,10 @@
+IOCR_WEIGHTS_LOCATION: artifacts
+created: '2025-07-15 13:21:02.989049'
+module_class: watson_doc_understanding.blocks.ocr.iocr.Iocr
+module_id: 097ce836-e740-42c3-92b5-cd0929142407
+name: HRL IOCR
+saved: '2025-07-15 13:21:02.989049'
+tracking_id: 071a8957-b401-43cc-929a-8d20d4667aa5
+version: 0.1.1
+watson_core_version: 1.21.0
+zipfile_provenance: /Users/iklamer/VSCodeProjects/WDU/release/models_upload/ocr_iocr_v0-1-1_2025-07-15_13_21_02-989049.zip

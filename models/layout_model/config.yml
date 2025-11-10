@@ -1,0 +1,9 @@
+created: '2025-01-08 13:21:02.989050'
+description: ZRL Page Layout Model
+module_class: watson_doc_understanding.blocks.layout_detection.layout_model.LayoutModel
+module_id: 13af57b2-4f46-4dcd-bf2d-8cab3a1ab4e7
+name: Layout Model (LM)
+saved: '2025-01-08 13:21:02.989050'
+version: 0.0.5
+watson_doc_understanding_version: 0.9.0
+zipfile_provenance: /Users/iklamer/VSCodeProjects/WDU/release/models_upload/layout_model_v0-0-5_2025-01-08_13_21_02-989050.zip

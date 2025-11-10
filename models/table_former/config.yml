@@ -1,0 +1,9 @@
+created: '2025-03-23 13:21:02.190233'
+description: ZRL TableFormer model
+module_class: watson_doc_understanding.blocks.table_extraction.table_former.TableFormer
+module_id: c2b025c4-b2f2-42d8-9a17-77dd6585755e
+name: Table Former (TF)
+saved: '2025-03-23 13:21:02.190233'
+version: 1.8.0
+watson_doc_understanding_version: 0.9.0
+zipfile_provenance: /Users/iklamer/VSCodeProjects/WDU/release/models_upload/table_former_v1-8-0_2025-03-23_13_21_02-190233.zip
