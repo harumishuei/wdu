@@ -53,8 +53,17 @@ dmypy.json
 *.onnx
 *.pt
 *.pth
+*.pth.tar
 
 # Logs
 *.log
+
+# Documents and output (not needed in repo)
+docs/
+output/
+
+# Large model artifacts
+*.bpe.model
+*.binary
 
 # Made with Bob
